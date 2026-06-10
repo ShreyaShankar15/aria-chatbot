@@ -4,14 +4,15 @@ A simple AI chatbot built using Python and the Groq API.
 
 ## Features
 
-- Interactive terminal chatbot
-- Secure API key storage using .env
-- Clean console output with Rich
+- AI-powered conversations
+- Terminal-based interface
+- Uses Groq LLMs
+- Environment variable support for API keys
 
 ## Installation
 
 ```bash
-pip install groq python-dotenv rich
+pip install -r requirements.txt
 ```
 
 ## Setup
@@ -27,3 +28,7 @@ GROQ_API_KEY=your_api_key_here
 ```bash
 python chatbot.py
 ```
+
+## Author
+
+Shreya Shankar
